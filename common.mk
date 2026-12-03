@@ -62,7 +62,9 @@ CONFIG_HAL_SRC_DIR := $(AUDIO_HAL_DIR)/configs/kona
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration.xml \
+    $(LOCAL_PATH)/configs/audio/audio_platform_info_qrd_awinic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_platform_info_qrd_awinic.xml \
     $(LOCAL_PATH)/configs/audio/audio_platform_info_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_platform_info_qrd.xml \
+    $(LOCAL_PATH)/configs/audio/mixer_paths_qrd_awinic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths_qrd_awinic.xml \
     $(LOCAL_PATH)/configs/audio/mixer_paths_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths_qrd.xml
 
 PRODUCT_COPY_FILES += \
