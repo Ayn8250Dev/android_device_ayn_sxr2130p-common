@@ -32,6 +32,10 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/etc/sensors/config/kona_hdk_qmi8658_0.json': blob_fixup()
+        .regex_replace(r'("x":.*\n\s*"data": )"\+x"', r'\1"+y"')
+        .regex_replace(r'("y":.*\n\s*"data": )"\+y"', r'\1"+x"')
+        .regex_replace(r'("z":.*\n\s*"data": )"\+z"', r'\1"-z"'),
     'vendor/etc/sensors/hals.conf': blob_fixup()
         .regex_replace('sensors.ssc.so', 'sensors.ayn.so'),
     'vendor/etc/wifi/wpa_supplicant_overlay.conf': blob_fixup()
